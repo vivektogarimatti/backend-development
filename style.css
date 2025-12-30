@@ -1,0 +1,13 @@
+.header {
+  display: flex;
+  justify-content: center;
+}
+#but {
+  background-color: #387ed1;
+  color: white;
+  display: flex;
+  justify-content: center;
+}
+#img {
+  size: 2cm;
+}
